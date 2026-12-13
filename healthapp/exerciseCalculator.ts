@@ -8,12 +8,12 @@ interface Result {
     average: number
 }
 
-interface MultiplyValues {
-  value1: number;
+interface Exercise {
+  value1: number[];
   value2: number;
 }
 
-const parseArguments = (args: string[]): MultiplyValues => {
+const parseArguments = (args: string[]): Exercise => {
   if (args.length < 4) throw new Error('Not enough arguments');
   if (args.length > 4) throw new Error('Too many arguments');
 
